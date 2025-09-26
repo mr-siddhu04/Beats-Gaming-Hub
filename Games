@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Awesome Gaming Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎮 The Gamer's Den 👾</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        
+        <section id="home">
+            <h2>Welcome, Player!</h2>
+            <p>Your ultimate destination for all things gaming. Check out our latest reviews and announcements below!</p>
+            <button onclick="alert('Time to play!')">Start Your Quest</button>
+        </section>
+
+        <section id="games">
+            <h2>Featured Games</h2>
+            <article class="game-card">
+                <h3>Cyberpunk City</h3>
+                <p>A massive open-world RPG with stunning graphics and deep lore.</p>
+                <a href="#">View Details</a>
+            </article>
+            <article class="game-card">
+                <h3>Cosmic Fighter</h3>
+                <p>Fast-paced, retro-style space combat shooter.</p>
+                <a href="#">Play Now</a>
+            </article>
+        </section>
+
+        <section id="news">
+            <h2>Latest News & Updates</h2>
+            <ul>
+                <li>Patch Notes for **Cyberpunk City** released!</li>
+                <li>New **Cosmic Fighter** tournament announced.</li>
+            </ul>
+        </section>
+        
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2025 My Gaming Hub. All rights reserved.</p>
+        <div id="contact">
+            <p>Follow us on social media!</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
